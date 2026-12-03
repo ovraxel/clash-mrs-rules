@@ -4,7 +4,7 @@ Sources (2):
 - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cctv.list
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/CCTV/CCTV.list
 
-Behavior: `domain`; unique rules: 44.
+Behavior: `domain`; unique rules: 47.
 
 Unsupported entries skipped: 0.
 
