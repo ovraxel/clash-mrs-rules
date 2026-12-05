@@ -4,7 +4,7 @@ Sources (2):
 - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bybit.list
 - https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit
 
-Behavior: `domain`; unique rules: 18.
+Behavior: `domain`; unique rules: 24.
 
 Unsupported entries skipped: 0.
 

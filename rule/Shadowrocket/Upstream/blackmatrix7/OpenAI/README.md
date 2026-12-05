@@ -1,6 +1,6 @@
 # OpenAI — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 53.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 59.
 
 ## Raw
 
