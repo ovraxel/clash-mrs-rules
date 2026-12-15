@@ -1,6 +1,6 @@
 # Google — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1398.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1400.
 
 ## Raw
 

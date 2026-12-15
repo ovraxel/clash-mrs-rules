@@ -5,7 +5,7 @@ Sources (3):
 - https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/youtube
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list
 
-Behavior: `domain`; unique rules: 183.
+Behavior: `domain`; unique rules: 184.
 
 Unsupported entries skipped: 0.
 

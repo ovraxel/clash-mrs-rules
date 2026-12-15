@@ -1,6 +1,6 @@
 # YouTubeMusic — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 179.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 180.
 
 ## Raw
 
