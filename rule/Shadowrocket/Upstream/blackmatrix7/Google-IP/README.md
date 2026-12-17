@@ -1,6 +1,6 @@
 # Google-IP — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `ipcidr`; unique rules: 6681.
+Provider: `blackmatrix7`; behavior: `ipcidr`; unique rules: 6663.
 
 ## Raw
 
