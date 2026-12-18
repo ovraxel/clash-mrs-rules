@@ -5,6 +5,7 @@ DOMAIN,audio-ssl.itunes.apple.com
 DOMAIN,audio.itunes.apple.com
 DOMAIN,mvod.itunes.apple.com
 DOMAIN,streamingaudio.itunes.apple.com
+DOMAIN-SUFFIX,amp-api-edge.media.apple.com
 DOMAIN-SUFFIX,amp-api-edge.music.apple.com
 DOMAIN-SUFFIX,amp-api.music.apple.com
 DOMAIN-SUFFIX,applemusic.berlin

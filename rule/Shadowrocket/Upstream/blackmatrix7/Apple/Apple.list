@@ -9,6 +9,7 @@ DOMAIN,adcdownload.apple.com.akadns.net
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
 DOMAIN,amp-api-updates.apps.apple.com
@@ -194,6 +195,7 @@ DOMAIN,s2.mzstatic.com
 DOMAIN,s3.mzstatic.com
 DOMAIN,s4.mzstatic.com
 DOMAIN,s5.mzstatic.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,se-edge.itunes.apple.com
 DOMAIN,se2.itunes.apple.com
 DOMAIN,search.itunes.apple.com
@@ -328,6 +330,7 @@ DOMAIN-SUFFIX,alchemysynth.com
 DOMAIN-SUFFIX,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,amp-api-edge.apps.apple.com
+DOMAIN-SUFFIX,amp-api-edge.media.apple.com
 DOMAIN-SUFFIX,amp-api-edge.music.apple.com
 DOMAIN-SUFFIX,amp-api-search-edge.apps.apple.com
 DOMAIN-SUFFIX,amp-api-updates.apps.apple.com
@@ -1929,6 +1932,7 @@ DOMAIN-SUFFIX,salebeatslasteststyle4you.com
 DOMAIN-SUFFIX,saleblackfridaydrebeats.com
 DOMAIN-SUFFIX,salecheaphandbags.com
 DOMAIN-SUFFIX,samebags.com
+DOMAIN-SUFFIX,sandbox.itunes.apple.com
 DOMAIN-SUFFIX,sanvaras.com
 DOMAIN-SUFFIX,scnshop.cc
 DOMAIN-SUFFIX,se-edge.itunes.apple.com
