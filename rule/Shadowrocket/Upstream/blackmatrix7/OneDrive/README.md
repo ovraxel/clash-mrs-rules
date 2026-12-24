@@ -1,6 +1,6 @@
 # OneDrive — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 25.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 22.
 
 ## Raw
 

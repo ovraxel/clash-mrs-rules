@@ -1,6 +1,6 @@
 # Amazon — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 270.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 260.
 
 ## Raw
 

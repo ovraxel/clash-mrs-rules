@@ -189,20 +189,12 @@ DOMAIN-SUFFIX,cloudfront.com
 DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,containersonaws.com
 DOMAIN-SUFFIX,createspace.com
-DOMAIN-SUFFIX,d1v5ir2lpwr8os.cloudfront.net
-DOMAIN-SUFFIX,d22qjgkvxw22r6.cloudfront.net
-DOMAIN-SUFFIX,d25xi40x97liuc.cloudfront.net
-DOMAIN-SUFFIX,d27xxe7juh1us6.cloudfront.net
-DOMAIN-SUFFIX,dmqdd6hw24ucf.cloudfront.net
 DOMAIN-SUFFIX,elasticbeanstalk.com
 DOMAIN-SUFFIX,gameon-masters.com
 DOMAIN-SUFFIX,gdansk-amazon.com
 DOMAIN-SUFFIX,images-amazon.com
 DOMAIN-SUFFIX,images-cn-8.ssl-images-amazon.com
 DOMAIN-SUFFIX,images-cn.ssl-images-amazon.com
-DOMAIN-SUFFIX,images-eu.ssl-images-amazon.com
-DOMAIN-SUFFIX,images-fe.ssl-images-amazon.com
-DOMAIN-SUFFIX,images-na.ssl-images-amazon.com
 DOMAIN-SUFFIX,imdb
 DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,imdb.to
@@ -229,7 +221,6 @@ DOMAIN-SUFFIX,kindleproject.com
 DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,media-imdb.com
-DOMAIN-SUFFIX,msh.amazon.co.uk
 DOMAIN-SUFFIX,nwcdcloud.cn
 DOMAIN-SUFFIX,nwcdcloud.com.cn
 DOMAIN-SUFFIX,nwcddns.cn
@@ -252,7 +243,6 @@ DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,siege-amazon.com
 DOMAIN-SUFFIX,ss2.us
 DOMAIN-SUFFIX,ssl-images-amazon.com
-DOMAIN-SUFFIX,static.siege-amazon.com
 DOMAIN-SUFFIX,thinkboxsoftware.com
 DOMAIN-SUFFIX,ueberamazon.de
 DOMAIN-SUFFIX,wfm.com

@@ -1,6 +1,6 @@
 # Disney — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 246.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 244.
 
 ## Raw
 

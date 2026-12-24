@@ -5,7 +5,7 @@ Sources (3):
 - https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/amazon
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Amazon/Amazon.list
 
-Behavior: `domain`; unique rules: 270.
+Behavior: `domain`; unique rules: 260.
 
 Unsupported entries skipped: 4.
 
