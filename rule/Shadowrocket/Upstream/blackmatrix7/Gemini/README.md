@@ -1,6 +1,6 @@
 # Gemini — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 85.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 98.
 
 ## Raw
 

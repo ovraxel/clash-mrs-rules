@@ -1,6 +1,6 @@
 # China — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 109057.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 109004.
 
 ## Raw
 

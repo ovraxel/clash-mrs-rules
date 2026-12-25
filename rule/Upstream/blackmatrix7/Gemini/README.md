@@ -5,7 +5,7 @@ Sources (3):
 - https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-gemini
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.list
 
-Behavior: `domain`; unique rules: 85.
+Behavior: `domain`; unique rules: 98.
 
 Unsupported entries skipped: 0.
 
