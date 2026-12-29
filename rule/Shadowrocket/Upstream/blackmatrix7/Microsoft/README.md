@@ -1,6 +1,6 @@
 # Microsoft — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 965.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 946.
 
 ## Raw
 

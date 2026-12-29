@@ -1,8 +1,11 @@
 # Shadowrocket RULE-SET; generated automatically.
+DOMAIN,ads-api.twitter.com
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-KEYWORD,twitter
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv
 DOMAIN-SUFFIX,t.co

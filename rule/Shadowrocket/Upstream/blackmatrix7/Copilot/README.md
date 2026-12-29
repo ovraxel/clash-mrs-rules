@@ -1,6 +1,6 @@
 # Copilot — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 884.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 866.
 
 ## Raw
 

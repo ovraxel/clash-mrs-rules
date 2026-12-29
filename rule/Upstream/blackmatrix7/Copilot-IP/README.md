@@ -7,7 +7,7 @@ Sources (3):
 
 Behavior: `ipcidr`; unique rules: 2.
 
-Unsupported entries skipped: 2.
+Unsupported entries skipped: 3.
 
 ## Raw
 

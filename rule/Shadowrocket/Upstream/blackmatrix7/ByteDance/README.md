@@ -1,6 +1,6 @@
 # ByteDance — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1104.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1111.
 
 ## Raw
 

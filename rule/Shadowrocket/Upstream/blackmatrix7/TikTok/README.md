@@ -1,6 +1,6 @@
 # TikTok — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 68.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 72.
 
 ## Raw
 
