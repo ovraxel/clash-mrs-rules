@@ -2,6 +2,7 @@
 DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-KEYWORD,twitter
+DOMAIN-SUFFIX,ads-api.twitter.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grok.com

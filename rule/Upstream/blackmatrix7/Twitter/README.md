@@ -6,7 +6,7 @@ Sources (4):
 - https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/twitter
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.list
 
-Behavior: `domain`; unique rules: 31.
+Behavior: `domain`; unique rules: 32.
 
 Unsupported entries skipped: 0.
 

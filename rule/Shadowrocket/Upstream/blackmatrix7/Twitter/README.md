@@ -1,6 +1,6 @@
 # Twitter — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 31.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 32.
 
 ## Raw
 
