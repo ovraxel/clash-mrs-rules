@@ -1,6 +1,6 @@
 # XiaoMi — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 179.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 182.
 
 ## Raw
 

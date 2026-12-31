@@ -1,6 +1,6 @@
 # Facebook-IP — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `ipcidr`; unique rules: 144.
+Provider: `blackmatrix7`; behavior: `ipcidr`; unique rules: 143.
 
 ## Raw
 

@@ -1,6 +1,6 @@
 # Gmail — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1301.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1303.
 
 ## Raw
 

@@ -1,6 +1,6 @@
 # Alibaba — Shadowrocket
 
-Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1497.
+Provider: `blackmatrix7`; behavior: `domain`; unique rules: 1498.
 
 ## Raw
 
